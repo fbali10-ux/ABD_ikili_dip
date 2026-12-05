@@ -7,10 +7,10 @@
       "Son_Kapanış": 19.5
     },
     {
-      "Sembol": "GS-PC",
+      "Sembol": "DLR-PK",
       "Dip_Tarih": "2026-11-27",
-      "Dipten_Sonra_%": 4.89,
-      "Son_Kapanış": 18.44
+      "Dipten_Sonra_%": 5.93,
+      "Son_Kapanış": 20.02
     },
     {
       "Sembol": "DLR-PJ",
@@ -19,17 +19,17 @@
       "Son_Kapanış": 17.67
     },
     {
-      "Sembol": "DLR-PK",
+      "Sembol": "GS-PC",
       "Dip_Tarih": "2026-11-27",
-      "Dipten_Sonra_%": 5.93,
-      "Son_Kapanış": 20.02
+      "Dipten_Sonra_%": 4.89,
+      "Son_Kapanış": 18.44
     },
     {
-      "Sembol": "TTMI",
+      "Sembol": "MS-PA",
       "Dip_Tarih": "2026-11-25",
-      "Dipten_Sonra_%": 26.32,
-      "Son_Kapanış": 73.48
+      "Dipten_Sonra_%": 5.1,
+      "Son_Kapanış": 18.13
     }
   ],
-  "last_run": "2026-12-05 01:43:18"
+  "last_run": "2026-12-05 10:20:35"
 }
