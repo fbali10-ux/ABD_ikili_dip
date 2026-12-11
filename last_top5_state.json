@@ -1,35 +1,35 @@
 {
   "top5": [
     {
+      "Sembol": "LUMN",
+      "Dip_Tarih": "2026-11-25",
+      "Dipten_Sonra_%": 17.49,
+      "Son_Kapanış": 4.3
+    },
+    {
       "Sembol": "MS-PA",
       "Dip_Tarih": "2026-11-25",
       "Dipten_Sonra_%": 4.12,
       "Son_Kapanış": 17.96
     },
     {
-      "Sembol": "LUMN",
-      "Dip_Tarih": "2026-11-25",
-      "Dipten_Sonra_%": 27.32,
-      "Son_Kapanış": 4.66
-    },
-    {
-      "Sembol": "XPO",
-      "Dip_Tarih": "2026-11-24",
-      "Dipten_Sonra_%": 17.97,
-      "Son_Kapanış": 203.22
-    },
-    {
       "Sembol": "SKM",
       "Dip_Tarih": "2026-11-24",
-      "Dipten_Sonra_%": 20.05,
-      "Son_Kapanış": 31.2
+      "Dipten_Sonra_%": 16.62,
+      "Son_Kapanış": 30.31
+    },
+    {
+      "Sembol": "GS-PA",
+      "Dip_Tarih": "2026-11-24",
+      "Dipten_Sonra_%": 3.72,
+      "Son_Kapanış": 18.1
     },
     {
       "Sembol": "ZTO",
       "Dip_Tarih": "2026-11-24",
-      "Dipten_Sonra_%": 5.66,
-      "Son_Kapanış": 20.34
+      "Dipten_Sonra_%": 8.83,
+      "Son_Kapanış": 20.95
     }
   ],
-  "last_run": "2026-12-10 11:13:56"
+  "last_run": "2026-12-11 05:27:58"
 }
