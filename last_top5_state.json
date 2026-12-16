@@ -1,35 +1,35 @@
 {
   "top5": [
     {
-      "Sembol": "NIO",
-      "Dip_Tarih": "2026-12-09",
-      "Dipten_Sonra_%": 19.48,
-      "Son_Kapanış": 2.76
+      "Sembol": "IRM",
+      "Dip_Tarih": "2026-12-14",
+      "Dipten_Sonra_%": 6.44,
+      "Son_Kapanış": 108.47
     },
     {
-      "Sembol": "XPEV",
+      "Sembol": "ARM",
+      "Dip_Tarih": "2026-12-14",
+      "Dipten_Sonra_%": 10.69,
+      "Son_Kapanış": 168.14
+    },
+    {
+      "Sembol": "SQM",
       "Dip_Tarih": "2026-12-08",
-      "Dipten_Sonra_%": 15.68,
-      "Son_Kapanış": 9.22
+      "Dipten_Sonra_%": 4.97,
+      "Son_Kapanış": 49.17
     },
     {
-      "Sembol": "AGNC",
-      "Dip_Tarih": "2026-12-08",
-      "Dipten_Sonra_%": 5.5,
-      "Son_Kapanış": 8.05
+      "Sembol": "CLS",
+      "Dip_Tarih": "2026-12-07",
+      "Dipten_Sonra_%": 16.53,
+      "Son_Kapanış": 219.92
     },
     {
-      "Sembol": "AAL",
-      "Dip_Tarih": "2026-12-08",
-      "Dipten_Sonra_%": 10.23,
-      "Son_Kapanış": 12.72
-    },
-    {
-      "Sembol": "LUMN",
-      "Dip_Tarih": "2026-11-25",
-      "Dipten_Sonra_%": 19.67,
-      "Son_Kapanış": 4.38
+      "Sembol": "ORCL",
+      "Dip_Tarih": "2026-12-07",
+      "Dipten_Sonra_%": 17.99,
+      "Son_Kapanış": 111.85
     }
   ],
-  "last_run": "2026-12-16 03:38:56"
+  "last_run": "2026-12-16 15:12:21"
 }
