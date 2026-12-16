@@ -3,33 +3,33 @@
     {
       "Sembol": "IRM",
       "Dip_Tarih": "2026-12-14",
-      "Dipten_Sonra_%": 6.44,
-      "Son_Kapanış": 108.47
+      "Dipten_Sonra_%": 7.6,
+      "Son_Kapanış": 109.66
     },
     {
       "Sembol": "ARM",
       "Dip_Tarih": "2026-12-14",
-      "Dipten_Sonra_%": 10.69,
-      "Son_Kapanış": 168.14
+      "Dipten_Sonra_%": 12.44,
+      "Son_Kapanış": 170.79
     },
     {
-      "Sembol": "SQM",
-      "Dip_Tarih": "2026-12-08",
-      "Dipten_Sonra_%": 4.97,
-      "Son_Kapanış": 49.17
+      "Sembol": "GEV",
+      "Dip_Tarih": "2026-12-11",
+      "Dipten_Sonra_%": 11.99,
+      "Son_Kapanış": 767.07
+    },
+    {
+      "Sembol": "CEG",
+      "Dip_Tarih": "2026-12-11",
+      "Dipten_Sonra_%": 11.54,
+      "Son_Kapanış": 252.0
     },
     {
       "Sembol": "CLS",
       "Dip_Tarih": "2026-12-07",
-      "Dipten_Sonra_%": 16.53,
-      "Son_Kapanış": 219.92
-    },
-    {
-      "Sembol": "ORCL",
-      "Dip_Tarih": "2026-12-07",
-      "Dipten_Sonra_%": 17.99,
-      "Son_Kapanış": 111.85
+      "Dipten_Sonra_%": 21.93,
+      "Son_Kapanış": 230.11
     }
   ],
-  "last_run": "2026-12-16 15:12:21"
+  "last_run": "2026-12-16 23:02:02"
 }
