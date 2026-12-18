@@ -7,29 +7,29 @@
       "Son_Kapanış": 7.22
     },
     {
-      "Sembol": "ON",
+      "Sembol": "GOOGL",
       "Dip_Tarih": "2026-12-15",
-      "Dipten_Sonra_%": 16.81,
-      "Son_Kapanış": 70.8
+      "Dipten_Sonra_%": 6.61,
+      "Son_Kapanış": 279.92
     },
     {
-      "Sembol": "SMCI",
+      "Sembol": "Q",
       "Dip_Tarih": "2026-12-15",
-      "Dipten_Sonra_%": 20.63,
-      "Son_Kapanış": 25.44
+      "Dipten_Sonra_%": 13.14,
+      "Son_Kapanış": 116.21
     },
     {
       "Sembol": "ETN",
       "Dip_Tarih": "2026-12-15",
-      "Dipten_Sonra_%": 8.21,
-      "Son_Kapanış": 331.5
+      "Dipten_Sonra_%": 8.27,
+      "Son_Kapanış": 331.68
     },
     {
-      "Sembol": "QCOM",
+      "Sembol": "AMAT",
       "Dip_Tarih": "2026-12-15",
-      "Dipten_Sonra_%": 15.23,
-      "Son_Kapanış": 168.21
+      "Dipten_Sonra_%": 12.56,
+      "Son_Kapanış": 326.57
     }
   ],
-  "last_run": "2026-12-17 21:08:11"
+  "last_run": "2026-12-18 00:26:30"
 }
