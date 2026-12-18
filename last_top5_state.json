@@ -1,35 +1,35 @@
 {
   "top5": [
     {
-      "Sembol": "RNA",
-      "Dip_Tarih": "2026-12-16",
-      "Dipten_Sonra_%": 14.42,
-      "Son_Kapanış": 7.22
-    },
-    {
       "Sembol": "GOOGL",
       "Dip_Tarih": "2026-12-15",
       "Dipten_Sonra_%": 6.61,
       "Son_Kapanış": 279.92
     },
     {
-      "Sembol": "Q",
+      "Sembol": "LRCX",
       "Dip_Tarih": "2026-12-15",
-      "Dipten_Sonra_%": 13.14,
-      "Son_Kapanış": 116.21
+      "Dipten_Sonra_%": 16.57,
+      "Son_Kapanış": 199.65
     },
     {
-      "Sembol": "ETN",
+      "Sembol": "AMKR",
       "Dip_Tarih": "2026-12-15",
-      "Dipten_Sonra_%": 8.27,
-      "Son_Kapanış": 331.68
+      "Dipten_Sonra_%": 15.88,
+      "Son_Kapanış": 33.56
     },
     {
-      "Sembol": "AMAT",
+      "Sembol": "SMCI",
       "Dip_Tarih": "2026-12-15",
-      "Dipten_Sonra_%": 12.56,
-      "Son_Kapanış": 326.57
+      "Dipten_Sonra_%": 20.63,
+      "Son_Kapanış": 25.44
+    },
+    {
+      "Sembol": "UMC",
+      "Dip_Tarih": "2026-12-15",
+      "Dipten_Sonra_%": 13.72,
+      "Son_Kapanış": 13.68
     }
   ],
-  "last_run": "2026-12-18 00:26:30"
+  "last_run": "2026-12-18 06:22:49"
 }
