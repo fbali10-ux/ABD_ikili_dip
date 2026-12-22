@@ -1,35 +1,35 @@
 {
   "top5": [
     {
-      "Sembol": "DKNG",
-      "Dip_Tarih": "2026-12-16",
-      "Dipten_Sonra_%": 10.89,
-      "Son_Kapanış": 17.41
-    },
-    {
-      "Sembol": "OWL",
-      "Dip_Tarih": "2026-12-16",
-      "Dipten_Sonra_%": 12.28,
-      "Son_Kapanış": 9.42
-    },
-    {
-      "Sembol": "RF-PC",
-      "Dip_Tarih": "2026-12-16",
-      "Dipten_Sonra_%": 4.92,
-      "Son_Kapanış": 23.69
-    },
-    {
       "Sembol": "CMC",
       "Dip_Tarih": "2026-12-16",
       "Dipten_Sonra_%": 8.99,
       "Son_Kapanış": 58.21
     },
     {
+      "Sembol": "RNA",
+      "Dip_Tarih": "2026-12-16",
+      "Dipten_Sonra_%": 11.57,
+      "Son_Kapanış": 7.04
+    },
+    {
       "Sembol": "NTR",
       "Dip_Tarih": "2026-12-16",
       "Dipten_Sonra_%": 4.88,
       "Son_Kapanış": 66.78
+    },
+    {
+      "Sembol": "FLUT",
+      "Dip_Tarih": "2026-12-16",
+      "Dipten_Sonra_%": 7.85,
+      "Son_Kapanış": 71.74
+    },
+    {
+      "Sembol": "OWL",
+      "Dip_Tarih": "2026-12-16",
+      "Dipten_Sonra_%": 12.28,
+      "Son_Kapanış": 9.42
     }
   ],
-  "last_run": "2026-12-21 23:37:57"
+  "last_run": "2026-12-22 05:45:24"
 }
