@@ -7,16 +7,16 @@
       "Son_Kapanış": 30.55
     },
     {
-      "Sembol": "CAG",
-      "Dip_Tarih": "2026-12-21",
-      "Dipten_Sonra_%": 7.25,
-      "Son_Kapanış": 13.75
-    },
-    {
       "Sembol": "LULU",
       "Dip_Tarih": "2026-12-21",
       "Dipten_Sonra_%": 10.16,
       "Son_Kapanış": 99.08
+    },
+    {
+      "Sembol": "CAG",
+      "Dip_Tarih": "2026-12-21",
+      "Dipten_Sonra_%": 7.25,
+      "Son_Kapanış": 13.75
     },
     {
       "Sembol": "STLD",
@@ -25,11 +25,11 @@
       "Son_Kapanış": 225.33
     },
     {
-      "Sembol": "FLUT",
+      "Sembol": "OWL",
       "Dip_Tarih": "2026-12-16",
-      "Dipten_Sonra_%": 11.62,
-      "Son_Kapanış": 74.25
+      "Dipten_Sonra_%": 13.95,
+      "Son_Kapanış": 9.56
     }
   ],
-  "last_run": "2026-12-28 23:48:30"
+  "last_run": "2026-12-29 06:06:46"
 }
