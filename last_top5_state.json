@@ -3,33 +3,33 @@
     {
       "Sembol": "IP",
       "Dip_Tarih": "2026-12-21",
-      "Dipten_Sonra_%": 6.0,
-      "Son_Kapanış": 30.55
+      "Dipten_Sonra_%": 6.44,
+      "Son_Kapanış": 30.67
     },
     {
       "Sembol": "LULU",
       "Dip_Tarih": "2026-12-21",
-      "Dipten_Sonra_%": 10.16,
-      "Son_Kapanış": 99.08
-    },
-    {
-      "Sembol": "CAG",
-      "Dip_Tarih": "2026-12-21",
-      "Dipten_Sonra_%": 7.25,
-      "Son_Kapanış": 13.75
+      "Dipten_Sonra_%": 10.59,
+      "Son_Kapanış": 99.47
     },
     {
       "Sembol": "STLD",
       "Dip_Tarih": "2026-12-17",
-      "Dipten_Sonra_%": 10.02,
-      "Son_Kapanış": 225.33
+      "Dipten_Sonra_%": 10.72,
+      "Son_Kapanış": 226.76
     },
     {
-      "Sembol": "OWL",
+      "Sembol": "AXP",
       "Dip_Tarih": "2026-12-16",
-      "Dipten_Sonra_%": 13.95,
-      "Son_Kapanış": 9.56
+      "Dipten_Sonra_%": 6.33,
+      "Son_Kapanış": 307.36
+    },
+    {
+      "Sembol": "RNA",
+      "Dip_Tarih": "2026-12-16",
+      "Dipten_Sonra_%": 9.43,
+      "Son_Kapanış": 6.91
     }
   ],
-  "last_run": "2026-12-29 06:06:46"
+  "last_run": "2026-12-29 14:49:54"
 }
