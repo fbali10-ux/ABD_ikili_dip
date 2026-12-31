@@ -13,23 +13,23 @@
       "Son_Kapanış": 223.48
     },
     {
-      "Sembol": "MP",
+      "Sembol": "USB-PH",
       "Dip_Tarih": "2026-12-16",
-      "Dipten_Sonra_%": 29.31,
-      "Son_Kapanış": 42.05
+      "Dipten_Sonra_%": 3.75,
+      "Son_Kapanış": 16.86
     },
     {
-      "Sembol": "IMO",
+      "Sembol": "NWG",
       "Dip_Tarih": "2026-12-16",
-      "Dipten_Sonra_%": 10.49,
-      "Son_Kapanış": 119.26
+      "Dipten_Sonra_%": 6.15,
+      "Son_Kapanış": 15.19
     },
     {
-      "Sembol": "EQNR",
+      "Sembol": "DVN",
       "Dip_Tarih": "2026-12-16",
-      "Dipten_Sonra_%": 10.45,
-      "Son_Kapanış": 39.31
+      "Dipten_Sonra_%": 11.67,
+      "Son_Kapanış": 44.03
     }
   ],
-  "last_run": "2026-12-31 00:32:13"
+  "last_run": "2026-12-31 07:49:36"
 }
