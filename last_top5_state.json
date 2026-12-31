@@ -3,33 +3,33 @@
     {
       "Sembol": "LULU",
       "Dip_Tarih": "2026-12-21",
-      "Dipten_Sonra_%": 8.11,
-      "Son_Kapanış": 97.23
+      "Dipten_Sonra_%": 9.7,
+      "Son_Kapanış": 98.66
     },
     {
       "Sembol": "STLD",
       "Dip_Tarih": "2026-12-17",
-      "Dipten_Sonra_%": 8.8,
-      "Son_Kapanış": 222.84
+      "Dipten_Sonra_%": 8.52,
+      "Son_Kapanış": 222.26
     },
     {
-      "Sembol": "DVN",
+      "Sembol": "FLUT",
       "Dip_Tarih": "2026-12-16",
-      "Dipten_Sonra_%": 12.34,
-      "Son_Kapanış": 44.29
+      "Dipten_Sonra_%": 8.18,
+      "Son_Kapanış": 71.96
     },
     {
-      "Sembol": "VNOM",
+      "Sembol": "CNA",
       "Dip_Tarih": "2026-12-16",
-      "Dipten_Sonra_%": 6.96,
-      "Son_Kapanış": 40.25
+      "Dipten_Sonra_%": 5.29,
+      "Son_Kapanış": 46.6
     },
     {
-      "Sembol": "MP",
+      "Sembol": "BP",
       "Dip_Tarih": "2026-12-16",
-      "Dipten_Sonra_%": 28.78,
-      "Son_Kapanış": 41.88
+      "Dipten_Sonra_%": 10.14,
+      "Son_Kapanış": 44.43
     }
   ],
-  "last_run": "2026-12-31 16:08:31"
+  "last_run": "2026-12-31 21:55:17"
 }
